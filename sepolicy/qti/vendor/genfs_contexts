@@ -1,6 +1,9 @@
 # Alert Slider
 genfscon proc /tristatekey    u:object_r:vendor_proc_tri_state_key:s0
 
+# Audio
+genfscon proc /tfa98xx-    u:object_r:vendor_proc_audio_smartpa:s0
+
 # Charging
 genfscon proc /charger                                                    u:object_r:vendor_proc_charger:s0
 genfscon proc /wireless                                                   u:object_r:vendor_proc_wireless:s0
